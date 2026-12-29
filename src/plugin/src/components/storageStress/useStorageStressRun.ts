@@ -29,14 +29,14 @@ import {
   type StorageStressGrowthCapReason,
   type StorageStressPresetId,
   type StorageStressRowSet,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 import type {
   AdminStorageStressAdapterPort,
   AdminStorageStressServices,
 } from '../../domain/adminPluginTypes';
 import { exportWorkspaceBackupJson } from '@domain/syncAndExports';
-import { downloadTextFile } from '@utils/webFileActions';
-import type { WorkspaceSnapshot } from '../../domain/models';
+import { downloadTextFile } from '@askkim/pedigree-host/utils/webFileActions';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import {
   NO_LOCAL_BACKUP_STORE_MESSAGE,
   presetPhotoBytes,

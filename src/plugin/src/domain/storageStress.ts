@@ -34,7 +34,7 @@
  * to rewrite.
  */
 
-import type { Animal, AnimalPhoto, BreedingRecord, SpeciesProfile, WorkspaceSnapshot } from './models';
+import type { Animal, AnimalPhoto, BreedingRecord, SpeciesProfile, WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 
 /** The species this tool owns. Named for the purpose and shown in the UI. */
 export const STRESS_SPECIES = 'Storage Stress';

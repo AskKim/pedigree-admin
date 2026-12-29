@@ -13,7 +13,7 @@ import {
   describeStorageStressGrowthCap,
   formatStorageStressBytes,
   type StorageStressGrowthBatch,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 import { CARD_CLASS, CLS_2, CLS_3, CLS_4, CLS_5, CLS_7 } from './classNames';
 import { formatSeconds, formatStressBytes } from './format';
 import type { EdgeReport } from './types';

@@ -16,7 +16,7 @@ import {
   formatStorageStressBytes,
   type StorageStressGrowthBatch,
   type StorageStressPresetId,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 import { CARD_CLASS, CLASSES, CLS_1, CLS_11, CLS_2, CLS_8, CLS_9 } from './classNames';
 import { ConfirmPress } from './ConfirmPress';
 import { describeCounts } from './format';

@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/components/StorageStressPage.tsx` (R10(a)); the run hook and the last-run panel read it.
  */
 
-import { findStorageStressPreset } from '@domain/storageStress';
+import { findStorageStressPreset } from '../../domain/storageStress';
 import type { LastRunRecord, RunLabel } from './types';
 
 /** One fixed key: the synchronous record of a run, so a hard crash cannot take it with it. */

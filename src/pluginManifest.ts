@@ -20,14 +20,13 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-admin',
-  version: '0.1.0-alpha.2',
+  version: '0.1.0-alpha.3',
   moduleId: 'admin',
   kind: 'route-cluster',
   title: 'Pedigree Admin Cluster',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
   "@domain/syncAndExports",
-  "@utils/es2018Shims",
   "@utils/lazyRoute",
   "@utils/timingConstants",
   "FactoryResetPanel",

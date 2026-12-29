@@ -9,7 +9,7 @@
  */
 
 import { Trash2 } from 'lucide-react';
-import { STRESS_SPECIES } from '@domain/storageStress';
+import { STRESS_SPECIES } from '../../domain/storageStress';
 import { CARD_CLASS, CLASSES, CLS_1, CLS_10, CLS_11, CLS_2, CLS_8 } from './classNames';
 import { ConfirmPress } from './ConfirmPress';
 

@@ -23,7 +23,7 @@ import {
   selectAdminQuickAddIds,
   type AdminQuickAddPhoto,
 } from '../domain/adminQuickAdd';
-import type { SpeciesProfile, WorkspaceSnapshot } from '../domain/models';
+import type { SpeciesProfile, WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import type {
   AdminQuickAddServices,
   AdminQuickAddWriteAdapter,

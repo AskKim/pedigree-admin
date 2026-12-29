@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/components/StorageStressPage.tsx` (R10(a)).
  */
 
-import { STRESS_SPECIES } from '@domain/storageStress';
+import { STRESS_SPECIES } from '../../domain/storageStress';
 import { CARD_CLASS, CLS_0, CLS_1, CLS_10, CLS_2 } from './classNames';
 
 interface WorkspacePanelProps {

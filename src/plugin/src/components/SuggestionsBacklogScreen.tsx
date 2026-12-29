@@ -26,7 +26,7 @@ import {
   X,
 } from 'lucide-react';
 import React, { memo, useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from 'react';
-import { foldSearchText } from '../domain/inputSanitization';
+import { foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
 import type { AdminSuggestionsServices } from '../domain/adminPluginTypes';
 import {
   type BacklogSection,
@@ -45,7 +45,7 @@ import {
 } from '../domain/suggestionsBacklog';
 import { formatTimestampedBackupSlug } from '../domain/syncAndExports';
 import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
-import { copyTextWithFallback, downloadTextFile } from '@utils/webFileActions';
+import { copyTextWithFallback, downloadTextFile } from '@askkim/pedigree-host/utils/webFileActions';
 
 const SHARED_CLASS_1 = 'min-h-[44px] sm:min-h-[36px] px-3 py-1.5 rounded-xl border border-[var(--workspace-border)] bg-[var(--workspace-canvas)] hover:bg-[var(--workspace-subtle)] text-xs font-semibold inline-flex items-center justify-center gap-1.5 disabled:opacity-45';
 const SHARED_CLASS_2 = 'bg-[var(--workspace-surface)] border border-[var(--workspace-border)] rounded-2xl p-5 sm:p-6 space-y-4';

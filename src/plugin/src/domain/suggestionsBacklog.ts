@@ -12,7 +12,7 @@
  * 100% pure TypeScript with zero browser DOM (`window`, `document`) or Node imports.
  */
 
-import { SLUG_NON_ALNUM_PATTERN, escapeSafeHtml, sanitizePlainText } from './inputSanitization';
+import { SLUG_NON_ALNUM_PATTERN, escapeSafeHtml, sanitizePlainText } from '@askkim/pedigree-host/domain/inputSanitization';
 
 export const SUGGESTIONS_BACKLOG_PATH = '/docs/plans/suggestions-backlog.md';
 export const MIN_CAPTURED_IDEA_LENGTH = 3;

@@ -31,8 +31,8 @@ import {
   Search,
 } from 'lucide-react';
 import { useCallback, useDeferredValue, useId, useMemo, useState } from 'react';
-import { formatByteSizePure } from '../domain/imageOptimizationSpec';
-import { foldSearchText } from '../domain/inputSanitization';
+import { formatByteSizePure } from '@askkim/pedigree-host/domain/imageOptimizationSpec';
+import { foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   buildPromptsCatalogManifest,
   isValidPromptsManifest,

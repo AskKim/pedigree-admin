@@ -34,7 +34,7 @@
 import { Activity, AlertTriangle, ArrowLeft, BookOpen, ClipboardCheck, ClipboardList, Download, FileCode2, FileText, HelpCircle, Layers, LayoutGrid, Lightbulb, ShieldCheck, Upload, X } from 'lucide-react';
 import React, { Suspense, useRef, useState } from 'react';
 import type { ComponentType } from 'react';
-import { readBlobAsArrayBuffer, readBlobAsText } from '@utils/es2018Shims';
+import { readBlobAsArrayBuffer, readBlobAsText } from '@askkim/pedigree-host/utils/es2018Shims';
 import {
   MAX_JSON_BACKUP_BYTES,
   MAX_ZIP_ARCHIVE_BYTES,
@@ -42,13 +42,13 @@ import {
   hasZipMagic,
   sanitizeFileName,
   validateUploadFileSize,
-} from '../domain/inputSanitization';
+} from '@askkim/pedigree-host/domain/inputSanitization';
 import { HumanAttentionRegisterPage } from './HumanAttentionRegisterPage';
 import { AdminInstallerBuildsPage } from './AdminInstallerBuildsPage';
 import { RunPage } from './RunPage';
 import { MarkdownLite } from './MarkdownLite';
-import { DialogShell } from './DialogShell';
-import type { WorkspaceSnapshot } from '../domain/models';
+import { DialogShell } from '@askkim/pedigree-host/components/DialogShell';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import type { AdminPluginProps, AdminStoreActions } from '../domain/adminPluginTypes';
 // Imported, not lazily split: Lost & Found is a page inside Admin, and Admin is one chunk that a
 // release build drops whole. A lazy page here would buy a separate chunk, a route-shaped edge and a

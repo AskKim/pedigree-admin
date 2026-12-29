@@ -18,7 +18,7 @@ import type {
   AdminQuickAddIds,
   AdminQuickAddPhoto,
 } from './adminQuickAdd';
-import type { Animal, AnimalPhoto, WorkspaceSnapshot } from './models';
+import type { Animal, AnimalPhoto, WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import type { CapturedIdeaEntry } from './suggestionsBacklog';
 import type { StorageStressRowSet } from './storageStress';
 

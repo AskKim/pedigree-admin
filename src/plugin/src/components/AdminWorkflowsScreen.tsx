@@ -21,7 +21,7 @@
 import { ArrowLeft, ClipboardList, Info, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { AdminWorkflowsData, AdminWorkflowEntryView } from '../domain/adminPluginTypes';
-import { DialogShell } from './DialogShell';
+import { DialogShell } from '@askkim/pedigree-host/components/DialogShell';
 import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
 
 interface AdminWorkflowsScreenProps extends AdminWorkflowsData {

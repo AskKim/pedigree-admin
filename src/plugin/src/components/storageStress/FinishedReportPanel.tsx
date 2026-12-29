@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/components/StorageStressPage.tsx` (R10(a)).
  */
 
-import { formatStorageStressBytes } from '@domain/storageStress';
+import { formatStorageStressBytes } from '../../domain/storageStress';
 import { CARD_CLASS, CLS_1, CLS_3, CLS_4, CLS_7 } from './classNames';
 import { formatSeconds, formatStressBytes, rowsPerSecond } from './format';
 import { PRESET_LABELS, type RunReport } from './types';

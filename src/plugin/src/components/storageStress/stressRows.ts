@@ -14,13 +14,13 @@ import {
   isStorageStressPhoto,
   isStorageStressSpeciesProfile,
   type StorageStressRowSet,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 import type {
   Animal,
   AnimalPhoto,
   BreedingRecord,
   WorkspaceSnapshot,
-} from '../../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 
 /** The dataset's rows as the tables they belong to, for write and delete alike. */
 export interface StressRows {

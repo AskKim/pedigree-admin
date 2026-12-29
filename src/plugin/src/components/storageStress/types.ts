@@ -13,9 +13,9 @@ import type {
   StorageStressGrowthBatch,
   StorageStressGrowthCapReason,
   StorageStressPresetId,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 import type { AdminStorageStressServices } from '../../domain/adminPluginTypes';
-import type { WorkspaceSnapshot } from '../../domain/models';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 
 /** The live workspace snapshot this page reads; the host supplies it. */
 export interface StorageStressStorePort {

@@ -21,7 +21,7 @@
 
 import { AlertTriangle, ArrowLeft, FileCode2, ShieldCheck } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { downloadTextFile } from '@utils/webFileActions';
+import { downloadTextFile } from '@askkim/pedigree-host/utils/webFileActions';
 import type {
   AdminInstallerArtifactView,
   AdminInstallerBuildReport,

@@ -15,7 +15,7 @@ import {
   type StorageStressCounts,
   type StorageStressFailureKind,
   type StorageStressPresetId,
-} from '@domain/storageStress';
+} from '../../domain/storageStress';
 
 /** Refusal when this browser has no local backup store for the pre-run backup. */
 export const NO_LOCAL_BACKUP_STORE_MESSAGE =

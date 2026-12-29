@@ -8,7 +8,7 @@
  * Moved verbatim out of `src/components/StorageStressPage.tsx` (R10(a)).
  */
 
-import type { StorageStressPresetId } from '@domain/storageStress';
+import type { StorageStressPresetId } from '../../domain/storageStress';
 import { CARD_CLASS, CLASSES, CLS_1, CLS_4, CLS_6, CLS_9 } from './classNames';
 import { formatDuration } from './format';
 import { PRESET_LABELS } from './types';

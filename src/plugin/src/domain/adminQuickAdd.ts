@@ -19,7 +19,7 @@ import type {
   AnimalStatus,
   BiologicalSex,
   WorkspaceSnapshot,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 
 export const ADMIN_QUICK_ADD_ID_PREFIX = 'qadd-';
 export const ADMIN_QUICK_ADD_TAG = 'admin-quick-add';

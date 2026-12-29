@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-admin",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Admin, Prompts Directory, Suggestions Backlog, Hide Module Helper, Workflows, and Storage Stress plugin bundle for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
