@@ -44,7 +44,7 @@ import {
   SUGGESTIONS_BACKLOG_PATH,
 } from '../domain/suggestionsBacklog';
 import { formatTimestampedBackupSlug } from '../domain/syncAndExports';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import { copyTextWithFallback, downloadTextFile } from '@utils/webFileActions';
 
 const SHARED_CLASS_1 = 'min-h-[44px] sm:min-h-[36px] px-3 py-1.5 rounded-xl border border-[var(--workspace-border)] bg-[var(--workspace-canvas)] hover:bg-[var(--workspace-subtle)] text-xs font-semibold inline-flex items-center justify-center gap-1.5 disabled:opacity-45';

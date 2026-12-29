@@ -12,7 +12,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import {
   ADMIN_QUICK_ADD_COUNT_PRESETS,
   ADMIN_QUICK_ADD_CUSTOM_MAX,

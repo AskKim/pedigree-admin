@@ -43,7 +43,7 @@ import {
   type PromptCatalogEntry,
   type PromptsCatalogManifest,
 } from '../domain/promptsCatalog';
-import { useAsyncSubmitLock } from '@utils/useAsyncSubmitLock';
+import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import type { AdminPromptsServices } from '../domain/adminPluginTypes';
 
 import bundledPromptsGzip from 'virtual:prompts-prose';
