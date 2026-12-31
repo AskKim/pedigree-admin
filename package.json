@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-admin",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Admin, Prompts Directory, Suggestions Backlog, Hide Module Helper, Workflows, and Storage Stress plugin bundle for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,23 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./ConfirmPress": {
+      "types": "./src/plugin/src/components/storageStress/ConfirmPress.tsx",
+      "import": "./src/plugin/src/components/storageStress/ConfirmPress.tsx"
+    },
+    "./OutsideToolsPanel": {
+      "types": "./src/plugin/src/components/storageStress/OutsideToolsPanel.tsx",
+      "import": "./src/plugin/src/components/storageStress/OutsideToolsPanel.tsx"
+    },
+    "./outsideTools": {
+      "types": "./src/plugin/src/components/storageStress/outsideTools.ts",
+      "import": "./src/plugin/src/components/storageStress/outsideTools.ts"
+    },
+    "./StorageStressHeader": {
+      "types": "./src/plugin/src/components/storageStress/StorageStressHeader.tsx",
+      "import": "./src/plugin/src/components/storageStress/StorageStressHeader.tsx"
+    }
   },
   "files": [
     "dist",

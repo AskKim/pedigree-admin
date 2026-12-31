@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-admin',
-  version: '0.1.0-alpha.3',
+  version: '0.1.0-alpha.4',
   moduleId: 'admin',
   kind: 'route-cluster',
   title: 'Pedigree Admin Cluster',
