@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-admin',
-  version: '0.1.0-alpha.4',
+  version: '0.1.0-alpha.5',
   moduleId: 'admin',
   kind: 'route-cluster',
   title: 'Pedigree Admin Cluster',
@@ -38,7 +38,7 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   "TeamworkViewerPage",
   "virtual:prompts-prose"
 ]),
-  sourceFileCount: 32,
+  sourceFileCount: 33,
   sourceFiles: Object.freeze([
   "src/components/AdminScreen.tsx",
   "src/components/AdminInstallerBuildsPage.tsx",
@@ -71,6 +71,7 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   "src/domain/adminQuickAdd.ts",
   "src/domain/promptsCatalog.ts",
   "src/domain/storageStress.ts",
-  "src/domain/suggestionsBacklog.ts"
+  "src/domain/suggestionsBacklog.ts",
+  "src/components/AcceptDefaultButton.tsx"
 ]),
 });
