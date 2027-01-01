@@ -2,7 +2,7 @@
 
 Admin, Prompts Directory, Suggestions Backlog, Hide Module Helper, Workflows, and Storage Stress plugin bundle for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.4` (Alpha V1)
+- **Version:** `0.1.0-alpha.5` (Alpha V1)
 - **Module ID:** `admin`
 - **Kind:** `route-cluster`
 - **Default status:** `hidden`
@@ -16,9 +16,13 @@ npm run verify
 npm pack
 ```
 
+## Named Subpath Exports
+
+- `AcceptDefaultButton` — the Getting Started accept-default button (markup and label text owned by the plugin).
+
 ## Extracted Source Files
 
-Extracted verbatim under `src/plugin/` (32 file(s)). The compiled package entrypoint (`dist/index.js` / `dist/index.d.ts`) exposes `PLUGIN_MANIFEST`.
+Extracted verbatim under `src/plugin/` (33 file(s)). The compiled package entrypoint (`dist/index.js` / `dist/index.d.ts`) exposes `PLUGIN_MANIFEST`.
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
